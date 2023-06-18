@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #853e3e;
+  color: #fff;
+}
+
+.head {
+  display: flex;
+  gap: 15px;
+  margin: 25px;
+  justify-content: flex-end;
+}
+
+.hlin {
+  text-decoration: none;
+  color: #aaa;
+}
+
+.second {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 110px;
+}
+
+h1 {
+  font-weight: bolder;
+  font-size: 100px;
+  margin-bottom: 30px;
+}
+
+input {
+  border: none;
+  padding: 20px;
+  width: 40%;
+  height: 30px;
+  border-radius: 20px;
+}
+
+.lik {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.kil {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
