@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: 'Inter' sans-serif;
+}
+
+.theSections {
+  padding: 5rem 0 5rem 0;
+}
+
+.theHead {
+  background-color: rgb(5, 116, 108);
+}
+
+.container {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 0rem 2rem 0rem 2rem;
+}
+
+.navContainer {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 2rem 2rem 2rem 2rem;
+}
+
+.heroDiv {
+  margin-top: -3rem;
+}
+
+.generateDiv {
+  background-color: rgb(180, 192, 198);
+  text-align: center;
+  /* display: grid; */
+  /* place-content: center; */
+  padding: 2rem;
+}
+
+.generateP {
+  font-size: 2rem;
+  color: rgb(5, 116, 108);
+}
+
+.generateP span {
+  font-size: 1.5rem;
+  color: inherit;
+  font-weight: 700;
+}
+
+.navBa,
+.firstList,
+.secondList {
+  display: flex;
+  align-items: center;
+}
+
+.navBa {
+  justify-content: space-between;
+}
+
+.firstList,
+.secondList {
+  gap: 2rem;
+  list-style-type: none;
+  font-weight: 700;
+  /* text-decoration: none; */
+}
+
+.listLink {
+  text-decoration: none;
+  font-size: 1.6rem;
+  color: rgb(236, 236, 236);
+}
+
+.requestLink {
+  border: 0.15rem solid;
+  padding: 1.4rem;
+  border-radius: 0.5rem;
+}
+
+.trialLink {
+  background-color: rgb(236, 236, 236);
+  color: rgb(5, 116, 108);
+  border: 0.15rem solid;
+  padding: 1.4rem;
+  border-radius: 0.5rem;
+}
+
+.top {
+  font-size: 3rem;
+}
+
+.grid2cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  justify-items: center;
+  align-items: center;
+  padding: 3rem;
+}
+
+.heroTextDiv {
+  font-size: 5rem;
+  font-weight: 1000;
+}
+
+.smallTextDiv {
+  margin-top: 2.9rem;
+  font-size: 2.2rem;
+}
+
+.workActionDiv {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+
+.startedA {
+  border: 0.18rem solid;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-decoration: none;
+  color: black;
+}
+
+.businessIMG {
+  width: 50%;
+}
+
+.rightHeroDiv {
+  display: flex;
+}
+
+.hero {
+  background-color: rgb(5, 116, 108);
+}
+
+.aboutDiv {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.subHead {
+  text-align: center;
+}

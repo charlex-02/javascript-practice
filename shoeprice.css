@@ -2,19 +2,157 @@ body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  /* font-family: sans-serif; */
+}
+
+.left {
+  font-size: 30px;
+  font-weight: bolder;
+  text-decoration: none;
+  color: #fff;
 }
 
 nav {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px 20px 100px;
+  background-color: #fc0ba0;
+  /* background-color: #fff; */
+}
+
+.rightnav {
+  display: flex;
+  gap: 30px;
+}
+
+.rightnav a img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.middlenav {
+  display: flex;
+  gap: 25px;
+  /* align-self: center; */
+}
+
+.middlenav a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+}
+
+.container {
+  padding: 0 90px 0 90px;
+  /* margin: 50px auto; */
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 300px;
+  margin-top: 10px;
 }
 
 article {
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.secondart {
+  align-self: center;
+}
+
+.tone {
+  /* margin-top: 50px; */
+  font-size: 20px;
+  color: #fc0ba0;
+  margin: 0;
+}
+
+.ttwo {
+  font-size: 50px;
+  font-weight: bolder;
+  letter-spacing: 3px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 20px;
+}
+
+.price {
+  display: flex;
+  gap: 20px;
+}
+
+.imageone {
+  width: 420px;
+  border-radius: 20px;
+}
+
+.imagetwo {
+  width: 90px;
+  border-radius: 20px;
 }
 
 .imagelist {
   display: flex;
   gap: 20px;
+}
+
+.quantity {
+  display: flex;
+  gap: 20px;
+}
+
+.pricet {
+  text-decoration: line-through;
+}
+
+.currency {
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.percentage {
+  font-weight: 800;
+  font-size: 15px;
+  align-self: center;
+  background-color: #db9cc3;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.zero {
+  align-self: center;
+}
+
+.minus {
+  font-size: 30px;
+  font-weight: 900;
+  color: #fc0ba0;
+}
+
+.add {
+  text-decoration: none;
+  align-self: center;
+  border: none;
+  color: #fff;
+  background-color: #fc0ba0;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.castro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.castroone {
+  align-self: flex-end;
 }
